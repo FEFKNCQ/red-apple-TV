@@ -1,3 +1,21 @@
+> **分支声明**
+> 本仓库是 [aston314/hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) 的 fork（分支），作为原作者删除后的镜像备份。
+> 版权归原作者所有；上游仓库未提供明确 LICENSE，本镜像未额外添加或改动许可文件，原始二进制文件未作修改。
+>
+> **国内 / 网络不佳下载备选**：可直接使用 [本 fork 的 Releases](https://github.com/FEFKNCQ/red-apple-TV/releases/latest) 下载，不依赖原作者仓库。
+>
+> 已镜像上游最新版 `v0.2.186` 资产：
+>
+> - [标准版 APK](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/hongguo-tv-0.2.186.apk)
+> - [Android 5 兼容版 APK](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/hongguo-tv-android5-0.2.186.apk)
+> - [MPV 版 APK](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/hongguo-tv-mpv-0.2.186.apk)
+> - [SHA256SUMS.txt](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/SHA256SUMS.txt)
+> - [update.json](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/update.json)
+> - [update-android5.json](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/update-android5.json)
+> - [update-mpv.json](https://github.com/FEFKNCQ/red-apple-TV/releases/download/v0.2.186/update-mpv.json)
+>
+> 说明：本镜像只同步上游 latest release。webOS、Linux、桌面版等测试渠道仍以原仓库对应 Release 为准。
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/aston314/hongguo-tv/main/assets/branding/hongguo-icon-circle.svg" width="88" height="88" alt="红果短剧 TV">
 </p>
@@ -7,19 +25,19 @@
 <p align="center">Android TV · webOS · macOS · Windows · Linux</p>
 
 <p align="center">
-  <a href="https://github.com/aston314/hongguo-tv-releases/releases/latest"><img src="https://img.shields.io/github/v/release/aston314/hongguo-tv-releases?filter=v*&amp;sort=semver&amp;display_name=tag&amp;label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&amp;style=flat&amp;color=DB411E" alt="最新正式版"></a>
-  <a href="https://github.com/aston314/hongguo-tv-releases/releases"><img src="https://img.shields.io/github/downloads/aston314/hongguo-tv-releases/total?label=%E5%8E%86%E5%8F%B2%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;style=flat&amp;color=2E7D32" alt="所有历史 Release 发布附件累计下载次数"></a>
-  <a href="https://github.com/aston314/hongguo-tv-releases/issues/new/choose"><img src="https://img.shields.io/badge/%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88-%E6%8F%90%E4%BA%A4%E5%BB%BA%E8%AE%AE-555?style=flat&amp;logo=github&amp;logoColor=white" alt="问题反馈 / 功能建议"></a>
+  <a href="https://github.com/FEFKNCQ/red-apple-TV/releases/latest"><img src="https://img.shields.io/github/v/release/FEFKNCQ/red-apple-TV?filter=v*&amp;sort=semver&amp;display_name=tag&amp;label=%E6%9C%80%E6%96%B0%E6%AD%A3%E5%BC%8F%E7%89%88&amp;style=flat&amp;color=DB411E" alt="最新正式版"></a>
+  <a href="https://github.com/FEFKNCQ/red-apple-TV/releases"><img src="https://img.shields.io/github/downloads/FEFKNCQ/red-apple-TV/total?label=%E5%8E%86%E5%8F%B2%E7%B4%AF%E8%AE%A1%E4%B8%8B%E8%BD%BD&amp;style=flat&amp;color=2E7D32" alt="所有历史 Release 发布附件累计下载次数"></a>
+  <a href="https://github.com/FEFKNCQ/red-apple-TV/issues/new/choose"><img src="https://img.shields.io/badge/%E9%97%AE%E9%A2%98%E5%8F%8D%E9%A6%88-%E6%8F%90%E4%BA%A4%E5%BB%BA%E8%AE%AE-555?style=flat&amp;logo=github&amp;logoColor=white" alt="问题反馈 / 功能建议"></a>
 </p>
 
 此仓库提供各平台安装包、版本说明和校验文件。
 
 ## 当前版本
 
-- [Android TV 最新正式版本](https://github.com/aston314/hongguo-tv-releases/releases/tag/v0.2.186)
-- [LG webOS 测试版 `.ipk`](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.186-test.27)
-- [Linux x86_64 AppImage 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.186-test.1)
-- [桌面版下载（macOS / Windows）](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.186)
+- [Android TV 最新正式版本](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/v0.2.186)
+- [LG webOS 测试版 `.ipk`](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/webos-v0.2.186-test.27)
+- [Linux x86_64 AppImage 测试版](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/linux-v0.2.186-test.1)
+- [桌面版下载（macOS / Windows）](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/desktop-v0.2.186)
 
 Android TV 和 webOS 的“找剧”支持收藏手机扫码页。手机与电视在同一局域网时，可以重复发送剧名。
 
@@ -43,15 +61,15 @@ Android 5 兼容版适用 Android 5.0/5.1，沿用标准版播放方式。已安
 
 ## 桌面版
 
-[桌面版 0.2.186](https://github.com/aston314/hongguo-tv-releases/releases/tag/desktop-v0.2.186) 提供 macOS 通用 ZIP 和 Windows x64 ZIP，并支持小窗播放，横竖屏自动适配，拖动缩放保持视频比例。macOS 需要 11 或更高版本；Windows 需要 Microsoft Edge WebView2 Runtime，默认播放 HEVC 依赖系统 HEVC Video Extensions；如仍无法播放，可在“设置 → 播放解码”选择“CPU 软解（WASM）”，下次播放或切集生效。软解支持 HEVC/H.264，不支持 ByteVC2，流畅度取决于 CPU，倍速暂时会改变音调。
+[桌面版 0.2.186](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/desktop-v0.2.186) 提供 macOS 通用 ZIP 和 Windows x64 ZIP，并支持小窗播放，横竖屏自动适配，拖动缩放保持视频比例。macOS 需要 11 或更高版本；Windows 需要 Microsoft Edge WebView2 Runtime，默认播放 HEVC 依赖系统 HEVC Video Extensions；如仍无法播放，可在“设置 → 播放解码”选择“CPU 软解（WASM）”，下次播放或切集生效。软解支持 HEVC/H.264，不支持 ByteVC2，流畅度取决于 CPU，倍速暂时会改变音调。
 
 ## webOS
 
-[webOS 0.2.186 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/webos-v0.2.186-test.27) 需要 LG Developer Mode 和 webOS 开发工具安装。它是同一应用版本的独立手动测试构建，使用现有 HTML5 播放流程，属于测试版渠道。
+[webOS 0.2.186 测试版](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/webos-v0.2.186-test.27) 需要 LG Developer Mode 和 webOS 开发工具安装。它是同一应用版本的独立手动测试构建，使用现有 HTML5 播放流程，属于测试版渠道。
 
 ## Linux
 
-[Linux x86_64 AppImage 0.2.186 测试版](https://github.com/aston314/hongguo-tv-releases/releases/tag/linux-v0.2.186-test.1) 依赖系统 WebKitGTK、GTK 3、GStreamer 及 HEVC/AAC 解码插件。下载后为文件增加执行权限，再运行 AppImage。
+[Linux x86_64 AppImage 0.2.186 测试版](https://github.com/FEFKNCQ/red-apple-TV/releases/tag/linux-v0.2.186-test.1) 依赖系统 WebKitGTK、GTK 3、GStreamer 及 HEVC/AAC 解码插件。下载后为文件增加执行权限，再运行 AppImage。
 
 ## 更新与反馈
 
